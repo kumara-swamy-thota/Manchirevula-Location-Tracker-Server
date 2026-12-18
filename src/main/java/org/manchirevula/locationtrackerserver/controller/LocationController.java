@@ -21,7 +21,7 @@ public class LocationController {
         this.repository = repository;
     }
 
-    // API 1: POST - receive JSON and store
+    // API 1: POST - receive JSON and stores
     @PostMapping
     public ResponseEntity<?> receiveLocation(@RequestBody LocationRecord record) {
         System.out.println("Received location record: " + record.toString());
